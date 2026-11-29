@@ -1,4 +1,5 @@
 import { Tabs } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons'
 
 export default function TabsLayout(){
     return(
@@ -9,11 +10,15 @@ export default function TabsLayout(){
             />           
             <Tabs.Screen 
                 name='alta'
-                options={{title:"Formulario"}}
+                options={{title:"Formulario",
+                    tabBarIcon:({color, size})=>(<Ionicons name="person-add" size={15} color={"red"}/>)
+                }}
             />           
             <Tabs.Screen 
                 name='consulta'
-                options={{title:"Listado"}}
+                options={{title:"Listado",
+                    tabBarIcon:({color, size})=>(<Ionicons name="person-add" size={15} color={"red"}/>)
+                }}
             />           
         </Tabs>
     );
